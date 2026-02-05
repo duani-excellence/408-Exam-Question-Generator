@@ -1,0 +1,4 @@
+﻿# ADK and RAG
+google-adk
+pypdf>=4.0.0
+litellm>=1.75.5

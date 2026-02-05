@@ -1,0 +1,7 @@
+﻿408lab/
+.venv/
+__pycache__/
+*.pyc
+.env
+/data/index/
+output/
